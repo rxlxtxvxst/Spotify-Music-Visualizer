@@ -1,0 +1,34 @@
+:root{
+  --bg:#07070b;
+  --panel:#0f1116;
+  --muted:#8b93a7;
+  --accent:#66e0ff;
+  --accent-2:#b06cff;
+}
+*{box-sizing:border-box}
+html,body,#app{height:100%;margin:0;background:linear-gradient(180deg,var(--bg),#0b0b10);color:#e6eef8;font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+header{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;background:rgba(255,255,255,0.01);border-bottom:1px solid rgba(255,255,255,0.02)}
+h1{font-size:18px;margin:0}
+.controls button{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--accent);padding:8px 12px;border-radius:8px;cursor:pointer}
+main{padding:18px;display:flex;flex-direction:column;gap:12px}
+.now{display:flex;align-items:center;gap:12px}
+#track-info{display:flex;align-items:center;gap:12px}
+#album-art{width:72px;height:72px;border-radius:8px;background:#111}
+#track-meta{min-width:220px}
+#track-name{font-weight:600}
+#track-artist{color:var(--muted);font-size:13px}
+#sync-status{margin-left:auto;color:var(--muted);font-size:13px}
+
+.visualizer-panel{display:flex;gap:12px;height:60vh}
+.sidebar{width:260px;background:linear-gradient(180deg,var(--panel),#0c0d11);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)}
+.sidebar h3{margin-top:0}
+.switch{display:block;cursor:pointer;margin:6px 0;padding:6px;border-radius:8px}
+.switch input{margin-right:8px}
+.note{font-size:12px;color:var(--muted);margin-top:10px}
+
+.canvas-wrap{flex:1;border-radius:12px;background:linear-gradient(180deg,#06060a,#0b0b10);display:flex;align-items:center;justify-content:center;padding:8px;position:relative;overflow:hidden;border:1px solid rgba(255,255,255,0.02)}
+#viz{width:100%;height:100%;display:block}
+
+footer{color:var(--muted);font-size:12px;text-align:center;padding:8px}
+input[type=range]{width:100%}
+button{outline:none}

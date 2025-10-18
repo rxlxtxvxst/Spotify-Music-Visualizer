@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kaleido-Sync — Spotify Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Kaleido-Sync 🎧</h1>
+      <div class="controls">
+        <button id="btn-login">Log in with Spotify</button>
+        <button id="btn-logout" hidden>Log out</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="now">
+        <div id="track-info">
+          <img id="album-art" src="" alt="" />
+          <div id="track-meta">
+            <div id="track-name">Not playing</div>
+            <div id="track-artist"></div>
+            <div id="track-progress">—</div>
+          </div>
+        </div>
+        <div id="sync-status">Not connected</div>
+      </section>
+
+      <section class="visualizer-panel">
+        <aside class="sidebar">
+          <h3>Visualizer options</h3>
+
+          <label class="switch"><input type="radio" name="mode" value="bars" checked> Bars</label>
+          <label class="switch"><input type="radio" name="mode" value="wave"> Waveform</label>
+          <label class="switch"><input type="radio" name="mode" value="particles"> Particles</label>
+          <label class="switch"><input type="radio" name="mode" value="abstract"> Abstract (sections)</label>
+
+          <h4>Options</h4>
+          <label>Dark Intensity <input id="intensity" type="range" min="0.2" max="2" step="0.1" value="1"></label>
+          <label>Sensitivity <input id="sensitivity" type="range" min="0.1" max="4" step="0.1" value="1"></label>
+          <button id="btn-center">Center Particles</button>
+          <p class="note">Polling every 1.5s (conservative for API limits). Some features may require Spotify Premium.</p>
+        </aside>
+
+        <div class="canvas-wrap">
+          <canvas id="viz"></canvas>
+        </div>
+      </section>
+
+      <footer>
+        <small>Built with Spotify Web API • PKCE • Visual effects © Kaleido-Sync</small>
+      </footer>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
